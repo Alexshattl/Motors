@@ -28,7 +28,7 @@ Before looking at each circuit, it helps to know the elements that appear in all
 
 Direct starting is the simplest and most economical method for starting electric motors, applying rated voltage directly to the windings through a contactor. It is used on small motors or loads that tolerate high current peaks, which can be 5 to 8 times the rated current.
 
-![](media/image23.png){width="2.46956583552056in" height="2.925347769028871in"}![](media/image24.png){width="3.9940080927384076in" height="2.7066327646544184in"}
+
 
 Components and Operation
 
@@ -36,7 +36,7 @@ Components and Operation
 
 - Control: Start button (BA) and stop button (BP).
 
-- Sequence: When \"Start\" is pressed, the contactor is energized and closes its main contacts, supplying the motor. \[[1](https://masam.cuautitlan.unam.mx/dycme/ce/arranque-directo/)\]
+- Sequence: When \"Start\" is pressed, the contactor is energized and closes its main contacts, supplying the motor. 
 
 **\**
 
@@ -45,8 +45,6 @@ Components and Operation
 Connection: Three phases (L1, L2, L3) pass through the circuit breaker, contactor, and thermal relay to the motor.
 
 Application: Ideal for standard induction motors where the supply can handle the inrush current.
-
-![](media/image25.jpeg){width="2.2391305774278214in" height="2.686956474190726in"} ![](media/image26.png){width="4.026087051618548in" height="2.492688101487314in"}
 
 The circuit shown in the figure presents the power diagram, which consists of a circuit breaker, which is the main switch, followed by the contactor connected to the power terminals, and finally the thermal relay connected to the three-phase motor. In the control diagram section, there is the stop button labeled BP, then the start button labeled BA, the normally closed auxiliary contact of the thermal relay labeled F, and finally the connection of the contactor control coil KM.
 
@@ -62,11 +60,8 @@ Note: The start button BA can be replaced by a switch that keeps the motor on wi
 
 This is the most basic control circuit for starting a three-phase motor.
 
-![](media/image27.png){width="6.299212598425197in" height="4.448857174103237in"}
-
 *Direct starting: power and control diagram (S0 = stop BP, S1 = start BA).*
 
-![](media/image28.png){width="5.6in" height="5.0615923009623796in"}
 
 *Direct starting: actual wiring of the power and control circuits in a single diagram (Q1, KM1 and F1 are the same devices in both circuits; S0 = stop BP, S1 = start BA).*
 
@@ -74,7 +69,6 @@ This is the most basic control circuit for starting a three-phase motor.
 
 3.  **Single-Phase Direct Starting**
 
-![](media/image29.png){width="3.4260870516185475in" height="1.9142869641294837in"} ![](media/image30.png){width="3.452174103237095in" height="2.486081583552056in"}
 
 - Connection: Phase and neutral pass through the same protection and control components as the three-phase circuit, suited to the single-phase voltage.
 
@@ -114,7 +108,6 @@ Stopping: When the stop pushbutton is pressed or the thermal relay trips due to 
 
 Star (Y) Connection: The end terminals (W2, U2, and V2) are bridged together, and the supply is applied to the start terminals (U1, V1, W1). This reduces the voltage across each coil by a factor of √3, decreasing the torque and the current.
 
-![](media/image31.png){width="6.299212598425197in" height="3.0933300524934384in"}
 
 *Star (Y) connection: winding diagram and actual connection in the terminal box.*
 
@@ -124,7 +117,6 @@ Star (Y) Connection: The end terminals (W2, U2, and V2) are bridged together, an
 
 Delta (Δ) Connection: Vertical jumpers are made joining the start of one coil to the end of the next (U1-W2, V1-U2, W1-V2). Here each coil receives the full line voltage, allowing the motor to deliver its rated power.
 
-![](media/image32.png){width="4.219653324584427in" height="2.0721292650918635in"}
 
 *Delta (Δ) connection: winding diagram and actual connection in the terminal box.*
 
@@ -140,11 +132,6 @@ Use: Large motors, so as not to overload the electrical network at startup.
 
 Wiring diagram of the star-delta starter for a three-phase motor. The image shows a realistic diagram of the star-delta (Y-Δ) starting system connection, used to reduce the starting current of a three-phase induction motor. It includes key components such as the three-phase main switch, the main contactor, the star and delta contactors, the thermal overload relay, the terminal blocks, and the three-phase motor. The wiring connects these components to achieve the automatic change from star to delta configuration after starting.
 
-![](media/image24.png){width="3.423611111111111in" height="2.320090769903762in"}![](media/image34.png){width="4.694444444444445in" height="2.6590977690288713in"}
-
-![](media/image35.png){width="4.701388888888889in" height="2.6147867454068243in"} **\**
-
-![](media/image36.png){width="5.511811023622047in" height="4.579186351706037in"}
 
 *Star-delta starting: control diagram (KM1 line, KM2 star, KM3 delta, KT1 timer).*
 
@@ -156,31 +143,17 @@ Wiring diagram of the star-delta starter for a three-phase motor. The image show
 
 In three-phase motors: Two contactors are used that swap two of the three phases.
 
-![](media/image37.png){width="5.4518514873140855in" height="3.001124234470691in"}
 
-*Three-phase reversing: power and control diagram (KM2 swaps L2 and L3).*
-
-![](media/image38.png){width="5.088888888888889in" height="4.919259623797025in"}
 
 *Three-phase reversing: actual wiring of the power and control circuits in a single diagram (KM1, KM2 and F1 are the same devices in both circuits; S0 stop, S1/S2 start, interlocking by NC contacts 21-22).*
 
 In single-phase motors: The connection of the auxiliary winding (the capacitor winding) is reversed.
 
-![](media/image39.png){width="6.299212598425197in" height="3.52455927384077in"}
-
-*Single-phase reversing: power diagram (auxiliary winding reversal) and control diagram.*
-
-![](media/image40.png){width="5.9in" height="6.3425in"}
-
-*Single-phase reversing: actual wiring of the power and control circuits in a single diagram (KM1 and KM2 swap the ends of the auxiliary winding with capacitor; same control logic as in three-phase).*
-
-Use: Garage doors, elevators, or conveyor belts. \[[1](https://www.facebook.com/groups/2164135067200809/posts/4198005873813708/), [2](https://equipmake.com/es/base-de-conocimientos/motor-de-induccion-electromagnetica/), [3](https://www.facebook.com/100076360658998/posts/diagrama-de-un-motor-inversi%C3%B3n-de-giroelectricidaddomiciliaria-motores-motor-ele/564944659394218/)\]
 
 System overview:
 
 The system makes it possible to control two electric motors (one three-phase and one two-phase) using two contactors (KM1 and KM2), each with its own protective thermal-magnetic breaker and a manual or automatic control selector.
 
-- ![🔋](media/image41.png){width="0.16527777777777777in" height="0.16527777777777777in"}**Main components:**
 
 Thermal-magnetic breakers (protections):
 
@@ -224,7 +197,6 @@ Both motors remain deactivated.
 
 It allows combining manual and automatic control. It protects the motors through thermal-magnetic breakers and contactors. It makes it easy to program operation using a time clock. It is suitable for industrial systems where motors with different types of supply (three-phase and two-phase) must be alternated. In summary, this circuit is an electrical control system that makes it possible to handle two motors with different types of supply (three-phase and two-phase), offering flexibility and protection in both manual and automatic operation.
 
-![](media/image43.png){width="5.118110236220472in" height="3.5965102799650044in"}![No hay ninguna descripción de la foto disponible.](media/image44.jpeg){width="4.533333333333333in" height="4.198966535433071in"}
 
 *Electrical diagram of the two motors with I--0--II selectors and time clock.*
 
@@ -240,7 +212,6 @@ Braking a three-phase motor by **direct current (DC) injection** consists of dis
 
 This process generates a **fixed magnetic field** that is stationary in the air gap. When the rotor (which is still turning by inertia) cuts the lines of this magnetic field, an electromotive force is induced that creates rotor currents. The interaction between these currents and the fixed magnetic field produces a **braking torque** that stops the motor quickly and smoothly. Injection voltage: A DC voltage significantly lower than the rated AC voltage is normally used (sometimes up to 10 times lower), determined by the resistance of the windings to avoid damage. Time control: It is crucial to use a timer to cut the DC injection once the motor stops, thus avoiding overheating of the coils. Adjustable braking torque: The torque can be regulated by varying the magnitude of the injected direct current.
 
-![Frenado por Inyección de Corriente Continua.](media/image45.jpeg){width="6.496527777777778in" height="3.779166666666667in"}
 
 *Operation of direct current injection braking*
 
@@ -250,15 +221,12 @@ The reason it is called **dynamic braking** is that the asynchronous machine sup
 
 In the following image we can see the two possibilities for connecting the direct current supply to the motor. The circuit that has been built uses the first connection shown.
 
-![Esquema conexiones de frenado de corriente continua motor trifasico](media/image46.jpeg){width="5.354166666666667in" height="4.722222222222222in"}
+
 
 *Power diagram*
 
 Here is the power circuit with the typical elements of a direct start, to which we add the protection for the step-down AC transformer and then the voltage source that applies the direct current to the stator. In the power diagram we can see the elements that work at high voltage.
 
-![Esquema de potencia frenado motor por inyección de corriente continua](media/image47.jpeg){width="5.381944444444445in" height="5.791666666666667in"}
-
-![](media/image48.png){width="6.3in" height="5.775in"}
 
 *DC injection braking: actual wiring of the power and control circuits in a single diagram (KM1 run, KM2 braking, KT1 timer), connected as in the power and control schematics above.*
 
