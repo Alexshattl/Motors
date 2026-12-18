@@ -219,24 +219,6 @@ In this braking procedure, the **stator is supplied with direct current** once w
 
 The reason it is called **dynamic braking** is that the asynchronous machine supplied with direct current behaves like a synchronous generator whose field winding -supplied with direct current- is located in the stator and whose armature is located in the rotor and is short-circuited. It would be the same operating principle as direct current injection braking.
 
-In the following image we can see the two possibilities for connecting the direct current supply to the motor. The circuit that has been built uses the first connection shown.
-
-
-
-*Power diagram*
-
-Here is the power circuit with the typical elements of a direct start, to which we add the protection for the step-down AC transformer and then the voltage source that applies the direct current to the stator. In the power diagram we can see the elements that work at high voltage.
-
-
-*DC injection braking: actual wiring of the power and control circuits in a single diagram (KM1 run, KM2 braking, KT1 timer), connected as in the power and control schematics above.*
-
-*Control diagram*
-
-In the following image we can see the control diagram, which is what is known as hard-wired logic. In the diagram we can see the elements that work at a lower or safety voltage, usually 24V. In this case it is with single-phase voltage at 220V.
-
-![Esquema de control frenado motor por inyección de corriente continua](media/image49.jpeg){width="4.479166666666667in" height="3.5589140419947505in"}
-
-**\**
 
 9.  **Two-speed motor (Dahlander):**
 
@@ -250,17 +232,16 @@ Control: S1 starts at low speed and S2 at high speed; S0 stops the motor. KM1 an
 
 Use: Fans, pumps, compressors, conveyor belts, and machine tools that need two fixed speeds.
 
-![](media/image50.png){width="3.1134678477690287in" height="2.6814818460192478in"}![](media/image51.png){width="3.162962598425197in" height="2.741492782152231in"}
 
 *Dahlander motor: power diagram.*
 
 *Dahlander motor: control diagram.*
 
-![](media/image52.png){width="6.3in" height="6.39545384951881in"}
+
 
 *Dahlander motor: actual wiring of the power and control circuits in a single diagram (KM1 low speed, KM2 high speed, KM3 bridge of 1U-1V-1W; F1/F2 thermal relays).*
 
-![](media/image53.png){width="4.0555008748906385in" height="2.0in"}
+
 
 *Dahlander motor: actual wiring in the terminal box (low and high speed).*
 
