@@ -128,7 +128,6 @@ How it works: The motor starts in \"Star\" configuration (drawing 1/3 of the usu
 
 Use: Large motors, so as not to overload the electrical network at startup.
 
-![No hay ninguna descripción de la foto disponible.](media/image33.jpeg){width="2.1518985126859143in" height="3.2277121609798773in"}
 
 Wiring diagram of the star-delta starter for a three-phase motor. The image shows a realistic diagram of the star-delta (Y-Δ) starting system connection, used to reduce the starting current of a three-phase induction motor. It includes key components such as the three-phase main switch, the main contactor, the star and delta contactors, the thermal overload relay, the terminal blocks, and the three-phase motor. The wiring connects these components to achieve the automatic change from star to delta configuration after starting.
 
@@ -193,7 +192,7 @@ Off Mode (position 0):
 
 Both motors remain deactivated.
 
-![✅](media/image42.png){width="0.16527777777777777in" height="0.16527777777777777in"}Advantages of the system:
+Advantages of the system:
 
 It allows combining manual and automatic control. It protects the motors through thermal-magnetic breakers and contactors. It makes it easy to program operation using a time clock. It is suitable for industrial systems where motors with different types of supply (three-phase and two-phase) must be alternated. In summary, this circuit is an electrical control system that makes it possible to handle two motors with different types of supply (three-phase and two-phase), offering flexibility and protection in both manual and automatic operation.
 
@@ -251,7 +250,6 @@ Use: Fans, pumps, compressors, conveyor belts, and machine tools that need two f
 
 How it works: The three-phase induction motor, also called an asynchronous motor, is today the most widely used electric motor in industrial applications, especially the squirrel-cage rotor type. It consists of a fixed stator, with a three-phase winding supplied by the three-phase mains, and a rotating rotor. There is no electrical connection between the stator and the rotor: the rotor currents are induced from the stator across the air gap.
 
-![](media/image54.png){width="4.921259842519685in" height="2.261119860017498in"}
 
 *Asynchronous motor: stator, rotor, fan (cooling flow), and squirrel-cage rotor.*
 
@@ -261,7 +259,6 @@ Synchronous speed: n_sinc = 60·f / p (f = mains frequency in Hz and p = pole pa
 
 Nameplate: It lists the rated data of the motor. In the example of this topic: three-phase motor (3\~), Δ/Y connection for 400/690 V with 29/17 A, duty S1, power 15 kW, cos φ = 0.85, 1430 rpm at 50 Hz, insulation class F, and IP 54 protection (standard IEC 34-1 / VDE 0530). Comparing 1430 rpm with the synchronous speed of 1500 rpm gives a slip of (1500 − 1430)/1500 ≈ 4.7 %, within the usual range.
 
-![](media/image55.png){width="4.724409448818897in" height="2.1607764654418196in"}
 
 *Nameplate of an asynchronous motor and the synchronous speed formula.*
 
@@ -275,7 +272,6 @@ How it works: The motor terminal box allows the windings to be connected in star
 
 **Delta (Δ):** line voltage U_LN = U_W and line current I_LN = √3 · I_W (vertical jumpers between the two rows of terminals).
 
-![](media/image56.png){width="5.511811023622047in" height="2.7559055118110236in"}
 
 *Terminal board: star and delta connection, with the voltage and current relationships.*
 
@@ -289,7 +285,6 @@ Use: This is the easiest case and is used mainly with small power ratings (up to
 
 **With motor protection switch:** a single device (Q11) integrates the thermal relay and a current sensor that acts on short circuits, and it is complemented by the contactor (Q12).
 
-![](media/image57.png){width="5.511811023622047in" height="2.7700382764654417in"}
 
 *Direct starting with thermal relay (left) and with motor protection switch (right).*
 
@@ -303,7 +298,6 @@ How it works: The motor is supplied during energization by a progressive rise in
 
 Use: Production lines, for example conveyor belts (reference model: Danfoss MCD100).
 
-![](media/image58.png){width="5.511811023622047in" height="2.004294619422572in"}
 
 *Soft starter: single-phase output voltage (thyristor control) and torque graph of the Danfoss MCD100.*
 
@@ -317,7 +311,6 @@ Physical circuit (actual wiring): The power path runs mains → Q1 → starter �
 
 **Protection:** Q1 protects against short circuits; overload is monitored by the starter\'s own electronics, so an external thermal relay is normally not needed.
 
-![](media/image59.png){width="7.244093394575678in" height="6.772834645669291in"}
 
 *Soft starter: actual wiring of power and control, with the inside of the unit shown (indicative diagram; terminal numbering and control voltage vary by manufacturer).*
 
@@ -335,7 +328,6 @@ How it works: It converts the constant voltage and frequency of the supply mains
 
 **4. Control / regulation circuit:** controls the inverter. It can incorporate an integrated positioner.
 
-![](media/image60.png){width="4.724409448818897in" height="2.721259842519685in"}
 
 *Block diagram of a frequency converter.*
 
@@ -351,7 +343,6 @@ Physical circuit (actual wiring): The power path runs mains → Q1 → drive →
 
 **Protection:** Q1 protects the input; motor overload is monitored by the drive itself based on the programmed rated current.
 
-![](media/image61.png){width="7.244093394575678in" height="6.9744914698162725in"}
 
 *Frequency converter: actual wiring of power and control, with the inside of the unit shown (indicative diagram; terminal numbering varies by manufacturer).*
 
@@ -417,4 +408,4 @@ Asynchronous + soft starter</td>
 
 Summary of criteria: asynchronous with drive when the speed of a conveyor or shifter must be regulated; asynchronous with soft starter when a soft start and stop at fixed speed is enough; brushless servomotor with positioner on robot axes, where position accuracy and dynamic response are required.
 
-Source of this extension: notes from Topic 6 \"Selection of Mechanisms and Motors\" (Robot Design and Simulation, Master\'s in Automation and Robotics, University of Alicante).
+
