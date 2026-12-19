@@ -14,7 +14,7 @@ Before looking at each circuit, it helps to know the elements that appear in all
 | **Timer (KT)** | Delay relay: its contacts change state after an adjustable time has elapsed since the coil is energized (on-delay). | Controls times: for example, the change from star to delta or the duration of direct current injection in braking. |  | |
 | **Three-position selector switch (I -- 0 -- II)** | Rotary switch that holds the selected position. Positions: I, 0 (off), and II. | Allows selecting the operating mode, for example manual (I), off (0), or automatic (II). | ||
 | **Transformer (T)** | Static machine that changes the value of an alternating voltage by electromagnetic induction between two windings (for example 220 V / 24 V). | Reduces the voltage to supply the control circuit or the direct current source for braking. |  | |
-| **Rectifier bridge** | Set of four diodes that converts alternating current (\~) into direct current (+ / −). | Provides the direct current that is injected into the stator during dynamic braking. | {width="1.0236220472440944in"  |  |
+| **Rectifier bridge** | Set of four diodes that converts alternating current (\~) into direct current (+ / −). | Provides the direct current that is injected into the stator during dynamic braking. |  |  |
 | **Three-phase motor (M)** | Machine that converts electrical energy into motion. Its terminals are identified as U1, V1, W1 (starts) and U2, V2, W2 (ends). | Drives the mechanical load. Depending on the circuit, it is connected in star, in delta, or in other configurations. |  |  |
 | **Pilot lamp (H)** | Low-power light indicator, with terminals X1-X2. | Indicates the circuit status: running, stopped, fault, etc. | |  |
 
