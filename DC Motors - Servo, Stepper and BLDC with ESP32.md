@@ -56,8 +56,6 @@ The servo needs only one signal pin and its own power supply: the ESP32 generate
 
 - A 470--1000 µF capacitor between +5 V and GND near the servo prevents ESP32 resets caused by voltage dips.
 
-![](media/image5.png){width="6.102362204724409in" height="3.905511811023622in"}
-
 Figure 1. Servo motor with ESP32: signal on GPIO 18, external 5 V supply, capacitor, and common GND.
 
 **Code (Arduino, ESP32Servo library)**
@@ -91,7 +89,6 @@ The ESP32 never powers the motor: it sends STEP pulses and the DIR direction to 
 
 - Never connect or disconnect the motor while the driver is powered: it can be damaged.
 
-![](media/image4.png){width="6.102362204724409in" height="4.119094488188976in"}
 
 Figure 2. NEMA 17 stepper with STEP/DIR driver (A4988/DRV8825/TMC2209) and ESP32.
 
@@ -137,7 +134,7 @@ This is the setup used in drones and RC aircraft. The ESC receives the same sign
 
 - The ESC must be \"armed\" by sending the minimum (1000 µs) for a few seconds at power-up. Always test without a propeller.
 
-![](media/image3.png){width="6.102362204724409in" height="3.905511811023622in"}
+
 
 Figure 3. BLDC with ESP32 (option A): signal to an ESC with common GND and 3S LiPo power.
 
@@ -169,7 +166,6 @@ For robots, gimbals, or homemade servos with smooth torque, the ESP32 generates 
 
 - Position sensor → ESP32 I2C or SPI (for closed-loop control).
 
-![](media/image2.png){width="6.102362204724409in" height="4.173228346456693in"}
 
 Figure 4. BLDC with ESP32 (option B): three-phase driver, AS5600 encoder, and FOC control with SimpleFOC.
 
