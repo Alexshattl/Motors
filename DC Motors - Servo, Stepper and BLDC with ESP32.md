@@ -36,8 +36,6 @@ It has permanent magnets on the rotor and three coils on the stator, with no bru
 
 ## ESP32 Connection at a Glance
 
-![cadena ESP32 -- driver -- motor · 3 tipos de motor](media/image1.png){width="6.0in" height="3.151784776902887in"}
-
 ESP32 -- driver -- motor chain · 3 motor types
 
 The servo connects directly to a PWM pin; the stepper and the BLDC go through a driver or an ESC with their own power supply. The wiring details for each are in the next three sections.
@@ -90,7 +88,7 @@ The ESP32 never powers the motor: it sends STEP pulses and the DIR direction to 
 - Never connect or disconnect the motor while the driver is powered: it can be damaged.
 
 
-Figure 2. NEMA 17 stepper with STEP/DIR driver (A4988/DRV8825/TMC2209) and ESP32.
+
 
 **Code (FastAccelStepper library)**
 
@@ -134,9 +132,6 @@ This is the setup used in drones and RC aircraft. The ESC receives the same sign
 
 - The ESC must be \"armed\" by sending the minimum (1000 µs) for a few seconds at power-up. Always test without a propeller.
 
-
-
-Figure 3. BLDC with ESP32 (option A): signal to an ESC with common GND and 3S LiPo power.
 
 \#include \<ESP32Servo.h\>\
 \
